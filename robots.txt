@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lizi-guo.github.io/sitemap.xml
