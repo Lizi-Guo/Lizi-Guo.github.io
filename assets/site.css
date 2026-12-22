@@ -47,13 +47,14 @@ nav [aria-current]{font-weight:600;color:var(--text)}
 /* About */
 .profile{display:grid;grid-template-columns:minmax(0,1fr) 230px;column-gap:46px;align-items:start}
 .photo{grid-column:2;grid-row:1/4;width:100%;height:auto;aspect-ratio:1/1.1;object-fit:cover;object-position:42% 50%;margin-top:6px}
-.bio p{margin-top:14px}
+.bio p{margin-top:14px;text-wrap:pretty}
 .advisor,.nowrap{white-space:nowrap}
-.contact{margin-top:16px}
+.bio ul{margin:6px 0 0;padding-left:22px}
+.contact{margin-top:24px}
+.contact h2{margin-bottom:6px}
 .recent,.block{margin-top:32px}
 .recent ul{margin:0 0 10px;padding-left:21px}
 .recent li{padding-left:3px;margin-bottom:7px}
-.note{font-size:14px;color:var(--muted);margin-top:30px}
 
 /* Research */
 .paper+.paper{margin-top:24px}
@@ -79,6 +80,7 @@ nav [aria-current]{font-weight:600;color:var(--text)}
   .profile{grid-template-columns:minmax(0,1fr) 162px;column-gap:24px}
   .bio{grid-column:1/-1}
   .profile h1{align-self:end}
+  .contact h2{display:none}
   .contact{grid-area:2/1;align-self:start;margin-top:8px;font-size:15px}
   .photo{grid-row:1/3;aspect-ratio:1.16;margin-top:0}
   .bio p:first-child{margin-top:22px}
@@ -93,6 +95,7 @@ nav [aria-current]{font-weight:600;color:var(--text)}
   .profile{grid-template-columns:minmax(0,1fr) 29%;column-gap:12px}
   .photo{aspect-ratio:1;align-self:center}
   .contact{font-size:14px}
+  .contact a{display:inline-block}
   .row{display:block}
   .date{margin-bottom:3px;padding:0}
   .date span{display:inline}

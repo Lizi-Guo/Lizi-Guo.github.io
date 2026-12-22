@@ -1,3 +1,8 @@
+// Load the matching page revision, then keep the canonical URL for sharing.
+if (location.search === '?v=3' && /^https?:$/.test(location.protocol)) {
+  history.replaceState(history.state, '', location.pathname + location.hash);
+}
+
 const root = document.documentElement;
 const theme = document.querySelector('.theme');
 function themeLabel() {
