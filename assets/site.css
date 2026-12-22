@@ -52,8 +52,8 @@ nav [aria-current]::after,nav a:hover::after{transform:scaleX(1)}
 .bio p{font-size:clamp(16px,1.35vw,18.5px);line-height:1.73;letter-spacing:-.017em;max-width:55ch}
 .bio p+p{margin-top:16px}
 .advisor{white-space:nowrap}
-.bio p a,.prose p a,.lead a,.row p a{color:var(--accent);text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--accent) 37%,transparent);text-decoration-thickness:1px;text-underline-offset:.2em}
-.bio p a:hover,.prose p a:hover,.lead a:hover,.row p a:hover{text-decoration-color:currentColor}
+.bio p a,.prose p a,.row p a{color:var(--accent);text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--accent) 37%,transparent);text-decoration-thickness:1px;text-underline-offset:.2em}
+.bio p a:hover,.prose p a:hover,.row p a:hover{text-decoration-color:currentColor}
 .contact{flex-wrap:wrap;gap:12px 25px;margin-top:30px;color:var(--body);font-size:14px;letter-spacing:-.015em;font-weight:470}
 .contact>*{gap:8px;white-space:nowrap}
 .contact .icon{width:18.5px;height:18.5px;color:var(--accent)}
@@ -70,7 +70,7 @@ main{min-height:calc(100vh - 278px)}
 .sectitle{padding:40px 0 16px}
 .sectitle h2{padding-top:.1em}
 .home .sectitle{padding-top:42px;padding-bottom:8px}
-.more,.out,.links,.jump,.term{font-size:14px;font-family:var(--sans);font-weight:520;letter-spacing:-.012em;color:var(--accent)}
+.more,.out,.links,.jump{font-size:14px;font-family:var(--sans);font-weight:520;letter-spacing:-.012em;color:var(--accent)}
 .more,.out,.jump a,.links>a{gap:6px;white-space:nowrap}
 .more{gap:9px;width:fit-content}
 .more .icon,.out .icon,.links .i-ext,.jump .icon{transition:transform .18s ease}
@@ -84,7 +84,7 @@ main{min-height:calc(100vh - 278px)}
 .compact .diagram{max-width:102px;align-self:center}
 .compact h3{font-size:clamp(22px,1.8vw,25px)}
 .out{justify-self:end;align-self:center}
-.meta,.date,.schedule time,.foot{color:var(--muted);font-size:14px;line-height:1.6}
+.meta,.date,.foot{color:var(--muted);font-size:14px;line-height:1.6}
 .meta{margin-top:7px}
 .sep{margin:0 4px}
 .rev::before{content:"· ";margin-inline:3px}
@@ -107,7 +107,7 @@ summary::-webkit-details-marker{display:none}
 pre{font:400 13px/1.7 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
 .copy{position:absolute;top:12px;right:14px;font-size:13px;color:var(--accent);padding:5px 8px;background:var(--soft)}
 .background{display:grid;grid-template-columns:28% 1fr;gap:28px;padding-top:46px;margin-top:24px}
-.prose,.lead{font-size:17px;line-height:1.8;max-width:76ch}
+.prose{font-size:17px;line-height:1.8;max-width:76ch}
 .prose p+p{margin-top:13px}
 .prose .more{margin-top:22px}
 .foot{border-top:1px solid var(--line);margin-top:80px;padding-block:28px 40px;gap:25px;font-size:13px}
@@ -122,12 +122,6 @@ pre{font:400 13px/1.7 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap
 .cv .info p{font-size:15px;line-height:1.55;color:var(--muted)}
 .cv h3{font-size:23px}
 .cv .sectitle,.teaching .sectitle{padding-bottom:12px!important}
-.term{color:var(--muted);white-space:nowrap}
-.lead{margin:17px 0 25px}
-.schedule{list-style:none;margin:0;padding:0;max-width:900px}
-.schedule li{display:grid;grid-template-columns:105px 1fr;gap:14px;padding-block:14px;border-top:1px solid var(--line)}
-.schedule time{color:var(--accent);font-weight:520;padding-top:2px;font-variant-numeric:tabular-nums}
-.seminars #homology{margin-top:38px}
 @media(max-width:1100px){
  :root{--gutter:6vw}
  .hero{gap:6%;grid-template-columns:1.4fr 1fr}
@@ -188,7 +182,7 @@ pre{font:400 13px/1.7 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap
  .meta,.date{font-size:13px}
  .abstract,.row .info p{font-size:15px}
  .background{margin-top:12px;padding-top:32px}
- .prose,.lead{font-size:16px}
+ .prose{font-size:16px}
  .foot{margin-top:48px;padding-block:24px 36px;gap:14px;font-size:12px}
  .page-head{align-items:flex-start;flex-direction:column;gap:16px;padding:44px 0 28px}
  .page-head h1{font-size:clamp(43px,9vw,60px)}
@@ -198,10 +192,6 @@ pre{font:400 13px/1.7 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap
  .date{padding:0;color:var(--accent)}
  .date span{display:inline}
  .date span:before{content:" · ";white-space:pre}
- .schedule li{grid-template-columns:61px 1fr;font-size:15px;gap:10px}
- .schedule time{font-size:13px}
- .term{display:block;margin-top:6px}
- .seminars .sectitle{display:block}
  .links{font-size:13px;gap:8px 18px}
  .copy{position:static;padding:8px 0 0}
  .cite>div{padding:15px}
@@ -266,5 +256,5 @@ pre{font:400 13px/1.7 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap
  .cv .date{padding:0}
  .cv .block+.block{margin-top:7pt!important}
  .cv #experience{break-before:page}
- .paper,.row,.schedule li{break-inside:avoid}
+ .paper,.row{break-inside:avoid}
 }
