@@ -53,7 +53,13 @@ nav [aria-current]{font-weight:600;color:var(--text)}
 .contact h2{margin-bottom:6px}
 .block{margin-top:32px}
 
-/* Research */
+/* Research Markdown: intro, sections, paper titles and bylines */
+.research main h1 + p{margin-top:14px;text-wrap:pretty}
+.research main h2{margin-top:32px}
+.research main h3{break-after:avoid}
+.research main p + h3{margin-top:24px}
+.research main h3 + p{color:var(--muted);font-size:14px;margin:3px 0 5px;break-after:avoid}
+.research main a{overflow-wrap:anywhere}
 .paper+.paper{margin-top:24px}
 .paper .meta,.date{color:var(--muted);font-size:14px}
 .paper .meta{margin:3px 0 5px}
@@ -99,7 +105,7 @@ nav [aria-current]{font-weight:600;color:var(--text)}
   .date span:before{content:" · "}
   .foot{gap:14px;font-size:13px;margin-top:30px}
   .foot a[href^=mailto]{display:none}
-  .block{margin-top:26px}
+  .block,.research main h2{margin-top:26px}
 }
 @media(max-width:374px){
   .frame{width:calc(100% - 30px)}

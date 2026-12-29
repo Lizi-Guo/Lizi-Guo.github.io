@@ -2,13 +2,24 @@
 
 [Academic homepage](https://lizi-guo.github.io/) for Lizi Guo, Department of Mathematics, University of Wisconsin–Madison.
 
-The site uses static HTML, CSS, and JavaScript. GitHub Pages publishes the repository root from `main`. There is no build step.
+## Editing Research
 
-## Editing
+[Edit Research in Markdown](https://github.com/Lizi-Guo/Lizi-Guo.github.io/edit/main/research/index.md)
 
-- Update the introduction in [index.html](index.html).
-- Maintain the full publication list, summaries, and BibTeX in [research/index.html](research/index.html).
-- Update [teaching and notes](teaching/index.html) in the teaching directory.
-- The shared stylesheet, script, portrait, and favicon are in [assets](assets/).
+Leave the first three lines in place. Edit the text below them. For a new paper, duplicate a block starting with `###` and keep the blank lines between the title, date and summary.
 
-Run `python3 -m http.server 8000` in this directory to preview the site at [localhost](http://localhost:8000/).
+```markdown
+### [Paper title](https://arxiv.org/abs/2611.01795)
+
+With coauthors · December 2026 · Submitted
+
+We prove ...
+```
+
+Use **Preview** to check the text, then **Commit changes** on `main`. GitHub Pages renders [research/index.md](research/index.md) with the Research layout. The live page keeps the site typography and navigation.
+
+## Other pages
+
+- [About](index.html)
+- [Teaching and notes](teaching/index.html)
+- [Shared styles and images](assets/)
