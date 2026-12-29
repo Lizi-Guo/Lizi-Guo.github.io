@@ -6,8 +6,8 @@ The site uses static HTML, CSS, and JavaScript. GitHub Pages publishes the repos
 
 ## Editing
 
-- Update the introduction and recent papers in [index.html](index.html).
-- Maintain the full publication list, summaries, and BibTeX in [research/index.html](research/index.html). Keep the three most recent entries in sync with the homepage.
+- Update the introduction in [index.html](index.html).
+- Maintain the full publication list, summaries, and BibTeX in [research/index.html](research/index.html).
 - Update [teaching and notes](teaching/index.html) in the teaching directory.
 - The shared stylesheet, script, portrait, and favicon are in [assets](assets/).
 
