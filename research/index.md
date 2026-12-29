@@ -8,6 +8,24 @@ I am interested in [high-dimensional hyperbolic geometry](#high) (*dim* ≥ 4) a
 
 ## High Dimensional Hyperbolic Geometry
 
+I am particularly interested in constructing hyperbolic manifolds in high dimensions. In group-theoretic terms, this amounts to finding torsion-free lattices in the Lie group Isom(ℍⁿ) ≅ PO(*n*, 1).
+
+There are two main approaches known to people. The first is combinatorial, using [hyperbolic Coxeter polytopes](https://arxiv.org/abs/2601.07552) to construct [discrete reflection groups](https://doi.org/10.1070/SM1967v001n03ABEH001992) and passing to [torsion-free subgroups of finite index](https://mathweb.tifr.res.in/Documents/Publications/Studies/Function_Theory.pdf#page=163). The second is number-theoretic, using [quadratic forms over totally real number fields](https://www.mathi.uni-heidelberg.de/~wienhard/retreat10/references/borel_harishchandra_2.pdf) to construct arithmetic lattices.
+
+One question that motivates my current research is the [higher-dimensional virtual fibering conjecture](https://arxiv.org/pdf/2510.01805#page=24).
+
+> **Conjecture.** Every complete finite-volume hyperbolic manifold of odd dimension *n* ≥ 3 admits a finite cover that fibers smoothly over the circle.
+
+The restriction to odd dimensions is essential. By the Gauss–Bonnet theorem, every even-dimensional hyperbolic manifold of finite volume has nonzero Euler characteristic and hence cannot fiber over the circle.
+
+In dimension three, the conjecture was settled through the celebrated work of [Agol](https://arxiv.org/abs/1204.2810) and [Wise](https://doi.org/10.1515/9780691213507). In higher dimensions, even the existence of a single example remained open until [Italiano, Martelli and Migliorini](https://arxiv.org/abs/2105.14795) constructed a cusped fibred hyperbolic 5-manifold, using the right-angled polytope P^5. In [dimension seven](https://arxiv.org/abs/2611.30871), I constructed infinitely many cusped fibred hyperbolic manifolds, using the right-angled polytope P^7 and P^8.
+
+How far can we push these constructions?
+
+One fundamental limitation of the polytopal approach is the dimension in which hyperbolic Coxeter polytopes can exist. Compact right-angled hyperbolic polytopes exist only up to [dimension four](https://ems.press/content/serial-article-files/43032#page=2). Even if we allow cusps, the dimension is at most [eight](https://arxiv.org/abs/2610.38900). More generally, in joint work with [Alexander Kolpakov and Fangting Zheng](https://arxiv.org/abs/2611.01795), we proved that every finite-volume hyperbolic Coxeter polytope has dimension at most 21. All three bounds are sharp (see [Potyagailo–Vinberg](https://ems.press/journals/cmh/articles/457) and [Borcherds](https://doi.org/10.1016/0021-8693%2887%2990245-6)).
+
+An alternative approach is using arithmetic constructions, which are available in every dimension. For odd-dimensional arithmetic hyperbolic manifolds of simplest type, virtual algebraic fibering is already known (see [Bergeron–Haglund–Wise](https://academic.oup.com/jlms/article-abstract/83/2/431/868192), [Agol](https://arxiv.org/abs/0707.4522), [Kielak](https://arxiv.org/abs/1809.09386) and [Fisher](https://arxiv.org/pdf/2112.00397#page=4)). I would like to understand how the arithmetic of the underlying lattices can be used to construct geometric fibrations over the circle in arbitrary odd dimensions. To the best of my knowledge, no such construction based directly on arithmetic methods is currently known in dimensions greater than three. 
+
 ### [Infinitely many commensurability classes of hyperbolic 7-manifolds that fiber over the circle](https://arxiv.org/abs/2611.30871)
 
 December 2026
@@ -33,6 +51,8 @@ With Jiming Ma, Yourong Zang, and Fangting Zheng · July 2026 · Submitted
 We classify the 141 finite-volume hyperbolic Coxeter 5-polytopes with eight facets and construct infinite families of pairwise incommensurable noncompact Coxeter polytopes in dimensions 4, 5, 6, 7, and 9.
 
 ## Low Dimensional Hyperbolic Geometry
+
+Actually, I refer to the dynamics of pseudo-Anosov homeomorphisms.
 
 ### [Lehmer's number is not an orientable stretch factor in genus six](https://arxiv.org/abs/2611.01350)
 
