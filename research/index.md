@@ -15,7 +15,8 @@ I am particularly interested in constructing hyperbolic manifolds in high dimens
 
 There are two main approaches known to people.
 
-- The first is **combinatorial**, using [hyperbolic Coxeter polytopes](https://arxiv.org/abs/2601.07552) to construct [discrete reflection groups](https://doi.org/10.1070/SM1967v001n03ABEH001992) and passing to [torsion-free subgroups of finite index](https://mathweb.tifr.res.in/Documents/Publications/Studies/Function_Theory.pdf#page=163). The second is **number-theoretic**, using [quadratic forms over totally real number fields](https://www.mathi.uni-heidelberg.de/~wienhard/retreat10/references/borel_harishchandra_2.pdf) to construct arithmetic lattices.
+- The first is **combinatorial**, using [hyperbolic Coxeter polytopes](https://arxiv.org/abs/2601.07552) to construct [discrete reflection groups](https://doi.org/10.1070/SM1967v001n03ABEH001992) and passing to [torsion-free subgroups of finite index](https://mathweb.tifr.res.in/Documents/Publications/Studies/Function_Theory.pdf#page=163).
+- The second is **number-theoretic**, using [quadratic forms over totally real number fields](https://www.mathi.uni-heidelberg.de/~wienhard/retreat10/references/borel_harishchandra_2.pdf) to construct arithmetic lattices.
 
 One question that motivates my current research is the [higher-dimensional virtual fibering conjecture](https://arxiv.org/pdf/2510.01805#page=24).
 
