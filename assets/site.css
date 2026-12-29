@@ -60,6 +60,17 @@ nav [aria-current]{font-weight:600;color:var(--text)}
 .research main p + h3{margin-top:24px}
 .research main h3 + p{color:var(--muted);font-size:14px;margin:3px 0 5px;break-after:avoid}
 .research main a{overflow-wrap:anywhere}
+.research-note{margin:16px 0 26px;border-block:1px solid var(--rule)}
+.research-note summary{display:flex;align-items:center;gap:12px;padding:12px 2px;list-style:none;font-weight:500}
+.research-note summary::-webkit-details-marker{display:none}
+.research-note summary::before{content:"";width:7px;height:7px;flex:none;border-right:2px solid;border-bottom:2px solid;transform:rotate(-45deg)}
+.research-note[open] summary::before{transform:translateY(-2px) rotate(45deg)}
+.research-note[open]{padding-bottom:22px}
+.research-note > :not(summary){max-width:78ch;line-height:1.72;margin:16px 0 0;text-wrap:pretty}
+.research-note summary + p{margin-top:4px}
+.research-note ul{padding-left:1.4em}
+.research-note li + li{margin-top:10px}
+.research-note blockquote{padding:12px 16px;border-left:3px solid var(--link);background:var(--subtle)}
 .paper+.paper{margin-top:24px}
 .paper .meta,.date{color:var(--muted);font-size:14px}
 .paper .meta{margin:3px 0 5px}
